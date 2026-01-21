@@ -1,5 +1,11 @@
 # 💫 About Me:
-Java backend developer passionate about building scalable microservices and clean APIs.<br>Java, Spring Boot, microservices, and open-source backend projects.<br>System design, cloud architecture, and scaling distributed systems.<br>Advanced Spring Boot, microservices patterns, Docker, and cloud basics.<br>Java, Spring Boot, REST APIs, and backend interview prep.<br>I enjoy debugging production bugs more than writing new features 😄
+Java backend developer focused on building scalable microservices and clean APIs.<br>
+Looking to collaborate on Java, Spring Boot, and open-source backend projects.<br>
+Seeking help with system design, cloud architecture, and scaling distributed systems.<br>
+Currently learning advanced Spring Boot, microservices patterns, Docker, and cloud basics.<br>
+Ask me about Java, Spring Boot, REST APIs, and backend interview preparation.<br>
+Fun fact: I enjoy debugging production issues more than writing new features 😄
+
 
 
 ## 🌐 Socials:
